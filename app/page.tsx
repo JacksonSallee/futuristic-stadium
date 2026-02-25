@@ -5,12 +5,6 @@ import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ZoomIn, ZoomOut, RotateCcw } from "lucide-react";
-import type { Metadata } from 'next'
- 
-export const metadata: Metadata = {
-  title: 'Futuristic Stadium?',
-  description: 'Futuristic Stadium as described by ChatGPT',
-}
 
 export default function FuturisticStadium() {
   const [scale, setScale] = useState(1);
